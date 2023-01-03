@@ -1,5 +1,5 @@
-# Üdvözlet az autókatalógus főoldalán!
-A project célja, hogy átmenjünk a tantárgyból
+# Üdvözlet az autókatalógus projekt főoldalán!
+A projekt célja, hogy egy autókereskedésnek API-ját szimuláljuk.
 ## Leírás:
 ### [Autokatalogus/src/main/](https://github.com/VictorShelley/Autokatalogus/tree/master/src/main)
 
